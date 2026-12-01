@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kue Pukis Kuy — Kasir</title>
+<meta name="theme-color" content="#D9822B">
+<meta name="description" content="Aplikasi kasir Kue Pukis Kuy: transaksi, omset, modal, dan laba.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Pukis Kuy">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><div class="logo" data-logo></div><div><b>Kue Pukis Kuy</b><small>Kasir & Laporan</small></div></div>
+    <nav id="sideNav"></nav>
+    <div class="foot"><div class="side-user" id="sideUser"></div><span class="mode" data-mode>Menyambung…</span></div>
+  </aside>
+  <main id="main"></main>
+</div>
+<nav class="bnav" id="bNav"></nav>
+<div class="scrim" id="scrim"></div>
+<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
+<div class="toast" id="toast"></div>
+<div class="auth" id="auth"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
